@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+sqlalchemy
+aiosqlite
+pydantic[email]
+pydantic-settings
+pyjwt
+pwdlib[argon2]
